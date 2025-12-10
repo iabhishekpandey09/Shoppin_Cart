@@ -1,0 +1,35 @@
+Overview
+
+This is a full-stack e-commerce / shopping-cart web application built with the MERN stack (MongoDB, Express.js, React.js, Node.js). 
+
+
+It uses Tailwind CSS for styling. 
+
+
+For products, it fetches data from a public API (likely something like “fakestoreapi”). 
+
+
+Payment/checkout integration uses Razorpay (or at least Razorpay is listed among the used technologies) — enabling real or simulated payment processing. 
+
+
+Features (expected / supported)
+
+Product listing / browsing
+
+Shopping cart functionality (add to cart, remove/update items)
+
+Integration with external API (for products)
+
+Payment integration (via Razorpay)
+
+Full-stack: backend (Node.js + Express + MongoDB) + frontend (React + Tailwind)
+
+Tech Stack & Tools Used
+
+Frontend: React.js, Tailwind CSS, likely standard JS libraries for state management/routing etc. 
+
+
+Backend: Node.js + Express.js, MongoDB (database) 
+
+
+Other: Use of third-party API for products (“fakestoreapi”), and payment gateway via Razorpay.
